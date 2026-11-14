@@ -39,10 +39,10 @@ UART transmitter/receiver module in Verilog.
 ## Tools & Technologies
 
 **Languages**
-<p><img src="https://img.shields.io/badge/Verilog-003366?style=for-the-badge" /> <img src="https://img.shields.io/badge/SystemVerilog-8A2BE2?style=for-the-badge" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" /></p>
+<p><img src="https://img.shields.io/badge/Verilog-003366?style=for-the-badge" /> <img src="https://img.shields.io/badge/SystemVerilog-8A2BE2?style=for-the-badge" /> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" /> <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" /></p>
 
 **FPGA & EDA**
-<p><img src="https://img.shields.io/badge/Vivado-CC0000?style=for-the-badge&logo=xilinx&logoColor=white" /> <img src="https://img.shields.io/badge/Quartus%20Prime-6C4C9B?style=for-the-badge" /> <img src="https://img.shields.io/badge/ModelSim-1E5288?style=for-the-badge" /> <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" /> <img src="https://img.shields.io/badge/Proteus-00A651?style=for-the-badge" /> <img src="https://img.shields.io/badge/NI%20Multisim-004A98?style=for-the-badge" /> <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white" /></p>
+<p><img src="https://img.shields.io/badge/Vivado-ED1C24?style=for-the-badge&logo=amd&logoColor=white" /> <img src="https://img.shields.io/badge/Quartus%20Prime-0071C5?style=for-the-badge&logo=intel&logoColor=white" /> <img src="https://img.shields.io/badge/ModelSim-1E5288?style=for-the-badge" /> <img src="https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white" /> <img src="https://img.shields.io/badge/Proteus-00A651?style=for-the-badge" /> <img src="https://img.shields.io/badge/NI%20Multisim-004A98?style=for-the-badge&logo=multisim&logoColor=white" /> <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge" /></p>
 
 **Libraries**
 <p><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" /> <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /></p>
@@ -63,8 +63,7 @@ UART transmitter/receiver module in Verilog.
 ## GitHub Stats
 
 <p align="center">
-  <img height="160" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=shbhm06&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="160" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=shbhm06&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://streak-stats.demolab.com?user=shbhm06&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <br>
