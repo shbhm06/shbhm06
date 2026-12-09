@@ -19,22 +19,22 @@ Electronics and Communication Engineering student at **NIT Rourkela**, building 
 
 ## Projects
 
-**[ECG Arrhythmia Accelerator](https://github.com/shbhm06/ecg_accelerator_fpga)**
+**[ECG Arrhythmia Accelerator](https://github.com/shbhm06/ECG-Classifier-FPGA)**
 FPGA-based ECG arrhythmia classifier on Zynq XC7Z020 (PYNQ-Z2), based on Loh et al. (ASAP 2020). DWT preprocessing → 4-block CNN → dense classifier in Verilog RTL, Q4.8 fixed-point, 80% accuracy at 65 MHz via an AXI4-Stream wrapper.
 
-**[FFT-Based Frequency-Domain Audio Equalizer](https://github.com/shbhm06/fft_audio_equalizer)** · *ongoing*
+**[FFT-Based Frequency-Domain Audio Equalizer](https://github.com/shbhm06/FFT-Audio-Equalizer)** · *ongoing*
 Pipelined radix-2 FFT/IFFT core in Verilog for frequency-domain audio equalization, with fixed-point butterfly units, a twiddle-factor ROM, and bit-reversal addressing — validated against a Python/NumPy golden model.
 
 **[FPGA Graphics Pipeline](https://github.com/shbhm06/fpga_graphics_pipeline)** · *ongoing*
 A small 3D rasterizer GPU in Verilog for the Basys3: VGA controller → BRAM framebuffer → line/triangle rasterization → fixed-point 3D transforms, shading and a Z-buffer. Each stage is checked against a software reference renderer via simulated frame dumps.
 
-**[CNN Accelerator (MNIST)](https://github.com/shbhm06/cnn_accelerator_MNIST)**
+**[CNN Accelerator (MNIST)](https://github.com/shbhm06/CNN-Accelerator-MNIST)**
 Fully pipelined 10-layer CNN inference engine for real-time digit classification, 100 MHz timing closure on a Xilinx Kria KV260, with an AXI4-Stream wrapper and DMA backpressure handling.
 
-**[Async FIFO (CDC-safe)](https://github.com/shbhm06/async_fifo)**
+**[Async FIFO (CDC-safe)](https://github.com/shbhm06/Async-FIFO)**
 Parameterized 16×8-bit async FIFO using Cummings' 2002 CDC methodology — gray-coded pointers, 2-stage synchronizers, timing closure across 100/50 MHz domains, verified with SystemVerilog assertions.
 
-**[UART_RXTX](https://github.com/shbhm06/UART_RXTX)**
+**[UART-RXTX](https://github.com/shbhm06/UART-RXTX)**
 UART transmitter/receiver module in Verilog.
 
 <br>
