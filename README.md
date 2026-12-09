@@ -25,7 +25,7 @@ FPGA-based ECG arrhythmia classifier on Zynq XC7Z020 (PYNQ-Z2), based on Loh et 
 **[FFT-Based Frequency-Domain Audio Equalizer](https://github.com/shbhm06/FFT-Audio-Equalizer)** · *ongoing*
 Pipelined radix-2 FFT/IFFT core in Verilog for frequency-domain audio equalization, with fixed-point butterfly units, a twiddle-factor ROM, and bit-reversal addressing — validated against a Python/NumPy golden model.
 
-**[FPGA Graphics Pipeline](https://github.com/shbhm06/fpga_graphics_pipeline)** · *ongoing*
+**[FPGA Graphics Pipeline](https://github.com/shbhm06/FPGA-Graphics-Pipeline)** · *ongoing*
 A small 3D rasterizer GPU in Verilog for the Basys3: VGA controller → BRAM framebuffer → line/triangle rasterization → fixed-point 3D transforms, shading and a Z-buffer. Each stage is checked against a software reference renderer via simulated frame dumps.
 
 **[CNN Accelerator (MNIST)](https://github.com/shbhm06/CNN-Accelerator-MNIST)**
